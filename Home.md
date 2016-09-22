@@ -24,9 +24,13 @@
 **필요 기술**
 * 예매/조회/변경/취소
  - 기차 관련 
+
    class: trailController, trailService, trailDAO, trailVO
+
    addtrail, updatetrail, removetrail, gettrails, gettrail
+
    sql: trail.xml
+
 * 회원가입/로그인
 * 알람
 * 검색
