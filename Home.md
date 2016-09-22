@@ -1,4 +1,4 @@
-## **종합 교통 예매**
+## **종합 교통 예약**
 
 ### **기능 정의**
 
@@ -36,6 +36,8 @@
 
 SQL, Java(Spring), HTML5
 
- - 참고
+
+
+ - 참고 링크
 [출처] 공공데이터포털 오픈 API 사용|작성자 tmtsw
 http://blog.naver.com/PostView.nhn?blogId=tmtsw&logNo=120191897875
